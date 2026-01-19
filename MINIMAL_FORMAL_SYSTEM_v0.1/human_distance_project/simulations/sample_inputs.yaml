@@ -1,0 +1,123 @@
+# 人心距模型模拟样本输入
+
+# 样本类型：不同关系类型的示例
+
+# 1. 亲密朋友关系
+intimate_friend:
+  similarity: 0.95
+  familiarity: 0.90
+  intimacy: 0.95
+  status_difference: 0.10
+  cultural_difference: 0.15
+
+# 2. 普通朋友关系
+ordinary_friend:
+  similarity: 0.75
+  familiarity: 0.70
+  intimacy: 0.60
+  status_difference: 0.25
+  cultural_difference: 0.30
+
+# 3. 同事关系
+colleague:
+  similarity: 0.65
+  familiarity: 0.75
+  intimacy: 0.30
+  status_difference: 0.40
+  cultural_difference: 0.25
+
+# 4. 上下级关系
+superior_subordinate:
+  similarity: 0.50
+  familiarity: 0.60
+  intimacy: 0.20
+  status_difference: 0.80
+  cultural_difference: 0.35
+
+# 5. 陌生人关系
+stranger:
+  similarity: 0.20
+  familiarity: 0.10
+  intimacy: 0.05
+  status_difference: 0.50
+  cultural_difference: 0.60
+
+# 6. 跨文化陌生人
+cross_cultural_stranger:
+  similarity: 0.15
+  familiarity: 0.05
+  intimacy: 0.05
+  status_difference: 0.40
+  cultural_difference: 0.90
+
+# 7. 双胞胎关系
+twins:
+  similarity: 0.98
+  familiarity: 0.99
+  intimacy: 0.98
+  status_difference: 0.05
+  cultural_difference: 0.05
+
+# 8. 导师学生关系
+mentor_student:
+  similarity: 0.70
+  familiarity: 0.80
+  intimacy: 0.45
+  status_difference: 0.65
+  cultural_difference: 0.30
+
+# 9. 远房亲戚
+distant_relative:
+  similarity: 0.55
+  familiarity: 0.40
+  intimacy: 0.35
+  status_difference: 0.50
+  cultural_difference: 0.45
+
+# 10. 同好者关系
+hobbyist:
+  similarity: 0.90
+  familiarity: 0.50
+  intimacy: 0.40
+  status_difference: 0.35
+  cultural_difference: 0.20
+
+# 批量随机样本配置
+random_samples:
+  count: 50
+  seed: 42
+  distributions:
+    similarity: uniform
+    familiarity: uniform
+    intimacy: uniform
+    status_difference: uniform
+    cultural_difference: uniform
+
+# 情境模拟
+simulations:
+  # 个人情境：相似度和亲密性较高
+  personal_context:
+    similarity: [0.7, 1.0]
+    familiarity: [0.6, 1.0]
+    intimacy: [0.6, 1.0]
+    status_difference: [0.0, 0.3]
+    cultural_difference: [0.0, 0.3]
+    sample_count: 20
+  
+  # 职业情境：地位差异可能较大
+  professional_context:
+    similarity: [0.3, 0.7]
+    familiarity: [0.2, 0.6]
+    intimacy: [0.1, 0.4]
+    status_difference: [0.3, 0.8]
+    cultural_difference: [0.2, 0.6]
+    sample_count: 20
+  
+  # 跨文化情境：文化差异较大
+  cross_cultural_context:
+    similarity: [0.2, 0.6]
+    familiarity: [0.1, 0.5]
+    intimacy: [0.1, 0.3]
+    status_difference: [0.2, 0.7]
+    cultural_difference: [0.7, 1.0]
+    sample_count: 10

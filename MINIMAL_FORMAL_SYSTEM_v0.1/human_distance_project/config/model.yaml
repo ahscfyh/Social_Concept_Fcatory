@@ -1,0 +1,10 @@
+concept: HumanPsychologicalDistance
+
+dimensions:
+  SIMILARITY: { type: positive, range: [0,1], weight: 0.3 }
+  FAMILIARITY: { type: positive, range: [0,1], weight: 0.25 }
+  INTIMACY: { type: positive, range: [0,1], weight: 0.2 }
+  STATUS_DIFFERENCE: { type: negative, range: [0,1], weight: 0.15 }
+  CULTURAL_DIFFERENCE: { type: negative, range: [0,1], weight: 0.1 }
+
+aggregation: weighted_sum
